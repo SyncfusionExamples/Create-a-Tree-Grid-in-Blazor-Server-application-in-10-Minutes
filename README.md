@@ -37,14 +37,19 @@ The TreeGrid is ideal for displaying hierarchical data structures such as task h
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `TreeGridSample.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd Create-a-Tree-Grid-in-Blazor-Server-application-in-10-Minutes
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
